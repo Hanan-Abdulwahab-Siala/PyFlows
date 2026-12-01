@@ -1,4 +1,4 @@
-# PyFlows
+# PyFlaws
 
 ## Using fine-tuned Mistral and DeepSeek models to detect flaws in Python code and produce refactored versions of the code.
 
